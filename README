@@ -1,0 +1,5 @@
+to run the server
+go run .\Server\main.go .\Server\handleClient.go .\Server\broadcast.go
+
+to run a client
+go run .\Client\main.go
